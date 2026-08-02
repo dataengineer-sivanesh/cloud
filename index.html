@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>CloudLedger — Cloud Cost Optimization Reference</title>
+<meta name="description" content="A reference wiki for cloud cost optimization across Azure, AWS, GCP, and Databricks — what each service does, where cost hides, and how to fix it." />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%231B2430%22/><text x=%2250%22 y=%2266%22 font-size=%2260%22 text-anchor=%22middle%22 fill=%22%23C08A2E%22 font-family=%22monospace%22>$</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Mobile top bar -->
+  <header class="topbar">
+    <button class="hamburger" id="hamburgerBtn" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <a class="topbar-brand" href="#/" onclick="closeDrawer()">
+      <span class="brand-mark">$</span>CloudLedger
+    </a>
+  </header>
+
+  <div class="shell">
+    <!-- Overlay for mobile drawer -->
+    <div class="scrim" id="scrim"></div>
+
+    <!-- Sidebar -->
+    <nav class="sidebar" id="sidebar" aria-label="Cloud providers and services">
+      <div class="sidebar-brand">
+        <a href="#/" onclick="closeDrawer()"><span class="brand-mark">$</span>CloudLedger</a>
+        <p class="sidebar-sub">cloud cost, indexed</p>
+      </div>
+
+      <div class="search-box">
+        <span class="search-prefix">&gt;</span>
+        <input id="searchInput" type="text" placeholder="find a service…" autocomplete="off" />
+      </div>
+
+      <div id="tree" class="tree"></div>
+
+      <div class="sidebar-footer">
+        <a href="https://github.com/" target="_blank" rel="noopener" id="repoLink">source on GitHub</a>
+      </div>
+    </nav>
+
+    <!-- Content -->
+    <main class="content" id="content" tabindex="-1">
+      <!-- rendered by app.js -->
+    </main>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
